@@ -63,7 +63,7 @@ def api_delete(endpoint):
     try:
         response = requests.delete(
             f"{API_URL}{endpoint}",
-            timeout=10
+            timeout=100
         )
 
         if response.ok:
